@@ -1,0 +1,5 @@
+data/
+kcl.zip
+*.wav
+*.zip
+__pycache__/

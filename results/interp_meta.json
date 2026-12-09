@@ -1,0 +1,11 @@
+{
+  "n_tests_for_bonferroni": 16,
+  "alpha": 0.05,
+  "bonf_alpha": 0.003125,
+  "p_formula": "(1 + count(null_auc >= real_auc)) / (1 + n_perm)",
+  "auc_real_note": "순열 검정 내부의 고정 시드 1회 CV 값. 성능 보고는 results_conditions.csv의 20회 반복 평균",
+  "files": [
+    "interp_f0_perm_2000.csv",
+    "interp_vad_threshold.csv"
+  ]
+}

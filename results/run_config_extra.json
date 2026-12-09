@@ -1,0 +1,15 @@
+{
+  "permutation_f0": "n_perm=200, seed 0, 5-fold",
+  "coef": "20 repeats x 5 folds = 100 fits",
+  "coef_targets": [
+    [
+      "speech",
+      "f0"
+    ],
+    [
+      "full",
+      "pause"
+    ]
+  ],
+  "mw_test": "two-sided, no multiple-comparison correction"
+}

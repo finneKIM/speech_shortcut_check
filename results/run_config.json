@@ -1,0 +1,7 @@
+{
+  "repeats": 20,
+  "n_perm": 200,
+  "classifier": "LogReg(C=0.5,balanced)",
+  "cv": "5-fold stratified (recording = speaker)",
+  "positive": "PD"
+}

@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+librosa
+praat-parselmouth
+silero-vad
+torch
